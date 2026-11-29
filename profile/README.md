@@ -1,42 +1,33 @@
 <div align="center">
   <a href="https://clareos.github.io">
-    <img src="https://clareos.github.io/brand/clareos-logo.png" alt="ClareOS Logo" width="96" height="96" />
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="https://clareos.github.io/profile/hero-banner-dark.svg" />
+      <source media="(prefers-color-scheme: light)" srcset="https://clareos.github.io/profile/hero-banner-light.svg" />
+      <img src="https://clareos.github.io/profile/hero-banner-dark.svg" alt="ClareOS — Everything You Need for Cloudflare Development" width="100%" />
+    </picture>
   </a>
 
-  <h1>ClareOS</h1>
-  <p><strong>Everything You Need for Cloudflare Development.</strong></p>
-  <p>
-    Open-source multi-tenant cloud control plane for the Cloudflare ecosystem — orchestrate
-    <strong>Workers, DNS, KV, R2, D1, Queues, Pages, Workers AI, Images, Cache, Access &amp; Zero Trust</strong>
-    from one transparent, developer-first workflow.
-  </p>
+  <br />
+  <br />
 
   <p>
     <a href="https://clareos.github.io">
-      <img src="https://img.shields.io/badge/Website-clareos.github.io-2563eb?style=for-the-badge&logo=cloudflare&logoColor=white" alt="ClareOS Website" />
+      <img src="https://img.shields.io/badge/Website-clareos.github.io-ff6a00?style=for-the-badge&logo=cloudflare&logoColor=white" alt="ClareOS Website" />
+    </a>
+    <a href="https://clareos.github.io/platform">
+      <img src="https://img.shields.io/badge/Platform-12%20Cloudflare%20Services-131922?style=for-the-badge&logo=cloudflareworkers&logoColor=ff6a00" alt="Platform Services" />
+    </a>
+    <a href="https://clareos.github.io/docs">
+      <img src="https://img.shields.io/badge/Docs-Guides%20%26%20Wrangler%20Builder-131922?style=for-the-badge&logo=readthedocs&logoColor=white" alt="Documentation" />
     </a>
     <a href="https://github.com/ClareOS/ClareOS">
-      <img src="https://img.shields.io/github/stars/ClareOS/ClareOS?style=for-the-badge&logo=github&color=0f172a" alt="ClareOS Stars" />
-    </a>
-    <a href="https://github.com/ClareOS/ClareOS/network/members">
-      <img src="https://img.shields.io/github/forks/ClareOS/ClareOS?style=for-the-badge&logo=github&color=334155" alt="ClareOS Forks" />
-    </a>
-    <a href="https://github.com/ClareOS">
-      <img src="https://img.shields.io/github/followers/ClareOS?label=Followers&style=for-the-badge&logo=github&color=0284c7" alt="ClareOS Followers" />
+      <img src="https://img.shields.io/github/stars/ClareOS/ClareOS?style=for-the-badge&logo=github&color=131922" alt="ClareOS Stars" />
     </a>
     <a href="https://github.com/ClareOS/ClareOS/blob/main/LICENSE">
-      <img src="https://img.shields.io/badge/License-MIT-10b981?style=for-the-badge" alt="MIT License" />
+      <img src="https://img.shields.io/badge/License-MIT-16a34a?style=for-the-badge" alt="MIT License" />
     </a>
-  </p>
-
-  <p>
-    <img src="https://img.shields.io/badge/Cloudflare-Workers%20%7C%20D1%20%7C%20R2%20%7C%20KV-F38020?style=flat-square&logo=cloudflare&logoColor=white" alt="Cloudflare Stack" />
-    <img src="https://img.shields.io/badge/TypeScript-5.x-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript" />
-    <img src="https://img.shields.io/badge/React-19-149ECA?style=flat-square&logo=react&logoColor=white" alt="React 19" />
-    <img src="https://img.shields.io/badge/Hono-Edge%20API-E36002?style=flat-square&logo=hono&logoColor=white" alt="Hono" />
-    <img src="https://img.shields.io/badge/Security-AES--256--GCM%20%7C%20WebAuthn-059669?style=flat-square" alt="Zero Trust Security" />
     <a href="mailto:clareos.dev@gmail.com">
-      <img src="https://img.shields.io/badge/Contact-clareos.dev%40gmail.com-ea4335?style=flat-square&logo=gmail&logoColor=white" alt="Email ClareOS" />
+      <img src="https://img.shields.io/badge/Contact-clareos.dev%40gmail.com-ea580c?style=for-the-badge&logo=gmail&logoColor=white" alt="Email ClareOS" />
     </a>
   </p>
 
@@ -45,15 +36,26 @@
     <a href="https://clareos.github.io/platform">Platform</a> ·
     <a href="https://clareos.github.io/docs">Documentation</a> ·
     <a href="https://clareos.github.io/developers">Developers</a> ·
+    <a href="https://clareos.github.io/community">Community</a> ·
     <a href="https://clareos.github.io/blog">Engineering Blog</a> ·
-    <a href="https://github.com/ClareOS/ClareOS/discussions">Discussions</a> ·
+    <a href="https://clareos.github.io/about">About</a> ·
     <a href="https://clareos.github.io/contact">Contact</a>
   </p>
 </div>
 
 ---
 
-## Live Ecosystem Snapshot
+<div align="center">
+  <a href="https://clareos.github.io/developers">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="https://clareos.github.io/profile/telemetry-strip-dark.svg" />
+      <source media="(prefers-color-scheme: light)" srcset="https://clareos.github.io/profile/telemetry-strip-light.svg" />
+      <img src="https://clareos.github.io/profile/telemetry-strip-dark.svg" alt="ClareOS Live GitHub Telemetry" width="100%" />
+    </picture>
+  </a>
+</div>
+
+<br />
 
 <!-- CLAREOS:METRICS:START -->
 | Organization & Maintainer | Public Repos | Stars | Forks | Followers | Open Issues | Portal Version |
@@ -61,62 +63,44 @@
 | [`github.com/ClareOS`](https://github.com/ClareOS) · Organization | **3** | **5** | **5** | **6** | **5** | `v1.0.0` |
 | [`github.com/clareos-dev`](https://github.com/clareos-dev) · Developer & Releases | **1** | — | — | **1** | — | Auto-Synced |
 
-> **Last Auto-Sync:** `2026-11-29 20:23 UTC` · Powered by GitHub Actions (`sync-profile-readme.yml`)
+> **Last Auto-Sync:** `2026-11-29 20:29 UTC` · Powered by GitHub Actions (`sync-profile-readme.yml`)
 <!-- CLAREOS:METRICS:END -->
 
 ---
 
-## What ClareOS Solves
+<div align="center">
+  <a href="https://clareos.github.io/platform">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="https://clareos.github.io/profile/capabilities-matrix-dark.svg" />
+      <source media="(prefers-color-scheme: light)" srcset="https://clareos.github.io/profile/capabilities-matrix-light.svg" />
+      <img src="https://clareos.github.io/profile/capabilities-matrix-dark.svg" alt="ClareOS 12-Service Cloudflare Capabilities Grid" width="100%" />
+    </picture>
+  </a>
+</div>
 
-Modern Cloudflare applications rarely stop at a single Worker. Teams quickly accumulate multiple accounts, staging/production zones, KV namespaces, R2 buckets, D1 SQLite databases, Queues, and Access policies.
+<br />
 
-**ClareOS** brings that entire lifecycle into one unified, MIT-licensed control plane:
-
-- **Multi-Account Orchestration:** Connect 1 to 100+ independent Cloudflare accounts via least-privilege API Tokens or OAuth 2.0 PKCE and synchronize inventories automatically.
-- **Immutable Worker Releases:** Package multi-module ES JavaScript & TypeScript Workers into **SHA-256 verified R2 release artifacts** for instant rollbacks.
-- **Canary Traffic Waves & Guardrails:** Roll out revisions incrementally (e.g., 10% canary) with automatic rollback triggers on 5xx error spikes.
-- **Local-First Edge Parity:** Develop offline with `LocalD1Database` SQLite parity and local `.data/r2` storage that match production Cloudflare bindings.
-- **Free & Paid Plan Adaptive:** Automatically uses `DEPLOY_QUEUE` on Workers Paid or falls back gracefully to `ctx.waitUntil` on Workers Free.
-
----
-
-## Edge Control-Plane Architecture
-
-```mermaid
-flowchart LR
-    U[Global Users / HTTP/3] --> CF[Cloudflare Anycast & WAF]
-    CF --> ZT[Zero Trust Access & Durable Object Rate Limiter]
-    ZT --> CO[ClareOS Control Plane & Smart Proxy]
-    CO --> W[Cloudflare Workers · V8 Isolates]
-    CO --> P[Cloudflare Pages · Static + Functions]
-    CO --> KV[Workers KV · Sub-5ms Routing Config]
-    CO --> R2[Cloudflare R2 · SHA-256 Artifacts]
-    CO --> D1[Cloudflare D1 · Ordered SQL Migrations]
-    CO --> Q[Cloudflare Queues · Async Jobs & DLQ]
-    CO --> AI[Workers AI · Edge GPU Inference]
-```
+<div align="center">
+  <a href="https://clareos.github.io/docs">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="https://clareos.github.io/profile/architecture-pipeline-dark.svg" />
+      <source media="(prefers-color-scheme: light)" srcset="https://clareos.github.io/profile/architecture-pipeline-light.svg" />
+      <img src="https://clareos.github.io/profile/architecture-pipeline-dark.svg" alt="ClareOS End-to-End Edge Execution Chain" width="100%" />
+    </picture>
+  </a>
+</div>
 
 ---
 
-## 12-Service Cloudflare Ecosystem Matrix
+## Core Platform Highlights
 
-| Layer | Services Covered | Key Capabilities Automated by ClareOS |
-| :--- | :--- | :--- |
-| **Compute & Frontend** | **Workers · Pages · Workers AI** | Multi-module TS/JS bundling, canary traffic waves, Pages preview promotion, AI model bindings & Vectorize quotas |
-| **Storage & State** | **KV · R2 · D1 · Queues** | Global hostname routing maps, zero-egress SHA-256 artifact registry, ordered `0001..N` SQL migrations, DLQ job replay |
-| **Networking & Media** | **DNS · Cache · Images** | Pre-flight DNS record diffing & orange-cloud toggles, Cloudflare Tunnels, surrogate cache purge, AVIF/WebP image variants |
-| **Security & Identity** | **Access · Zero Trust** | Access JWT verification, 24-permission tenant RBAC, AES-256-GCM vault, WebAuthn passkeys & TOTP MFA |
-
----
-
-## Security & Cryptographic Posture
-
-| Control | Implementation Detail |
+| Pillar | What ClareOS Delivers |
 | :--- | :--- |
-| **Credential Vault** | Write-only Cloudflare API tokens encrypted server-side with **AES-256-GCM**, unique 96-bit IVs, and rotating key IDs |
-| **Access Control** | Multi-tenant **24-permission RBAC**, **WebAuthn hardware passkeys**, TOTP MFA, and strict CSRF protection |
-| **Egress Hardening** | Smart Proxy upstream validation blocking loopback, link-local metadata (`169.254.169.254`), and private RFC 1918 CIDRs |
-| **Supply Chain** | **SHA-256** content-addressed Worker bundles in R2, automated CodeQL analysis, and Dependabot dependency scanning |
+| **Multi-Account Orchestration** | Connect 1 to 100+ independent Cloudflare accounts via scoped API Tokens or **OAuth 2.0 PKCE** with automated inventory sync |
+| **Immutable R2 Revisions** | Package multi-module ES JS/TS Workers with **SHA-256** verification inside R2 for instant one-click rollbacks |
+| **Canary Traffic Waves** | Shift traffic incrementally (e.g., 10% canary) with automatic error-budget rollback on 5xx spikes |
+| **Zero Trust & Cryptographic Vault** | Write-only secrets encrypted via **AES-256-GCM**, **24-permission RBAC**, **WebAuthn passkeys**, TOTP MFA & strict **SSRF CIDR** filtering |
+| **Local-First Edge Parity** | Develop offline with `LocalD1Database` SQLite parity and `.data/r2` storage; adapts cleanly between Workers Free (`ctx.waitUntil`) and Paid (`Queues`) |
 
 ---
 
@@ -126,8 +110,8 @@ flowchart LR
 | Repository | Stack | Stars | Forks | Updated | Focus |
 | :--- | :--- | :---: | :---: | :---: | :--- |
 | [`ClareOS/ClareOS`](https://github.com/ClareOS/ClareOS) | TypeScript | 5 | 5 | 2026-11-29 | Manage connected Cloudflare accounts, Workers, D1, R2, KV, Smart Proxy routes, and Git deployments behind tenant RBAC, MFA, and AES-256-GCM encryption. |
-| [`ClareOS/ClareOS.github.io`](https://github.com/ClareOS/ClareOS.github.io) | TypeScript | 0 | 0 | 2026-11-29 | ClareOS is a multi-tenant control plane that connects independent Cloudflare accounts via scoped API Tokens or Cloudflare OAuth 2.0, synchronizes Worker inventories, manages multi-module JS/TS source packages, and orchestrates isolated bulk & canary deployments across 1 to 100+ Cloudflare accounts. |
-| [`ClareOS/.github`](https://github.com/ClareOS/.github) | Docs / Config | 0 | 0 | 2026-11-29 | ClareOS ecosystem repository |
+| [`ClareOS/ClareOS.github.io`](https://github.com/ClareOS/ClareOS.github.io) | TypeScript | 0 | 0 | 2026-11-29 | Official ClareOS portal, interactive Wrangler config builder, docs & engineering blog |
+| [`ClareOS/.github`](https://github.com/ClareOS/.github) | Docs / Config | 0 | 0 | 2026-11-29 | Organization profile README, community health files & security policy |
 <!-- CLAREOS:REPOS:END -->
 
 ---
@@ -177,22 +161,6 @@ flowchart LR
 
 ---
 
-<details>
-<summary><strong>Quick Start & Profile Sync Reference</strong></summary>
-
-```bash
-git clone https://github.com/ClareOS/ClareOS.git
-cd ClareOS && npm install
-npm run dev
-```
-
-- **Portal & Interactive Wrangler Builder:** [clareos.github.io/platform](https://clareos.github.io/platform)
-- **Live Sync Pipeline:** Automatically updated every 6 hours and on `main` pushes via `.github/workflows/sync-profile-readme.yml` in [`ClareOS/ClareOS.github.io`](https://github.com/ClareOS/ClareOS.github.io).
-
-</details>
-
----
-
 ## Maintainers, Community & Contact
 
 | Role | Account / Link | Focus |
@@ -204,5 +172,10 @@ npm run dev
 | **Direct Contact** | [`clareos.dev@gmail.com`](mailto:clareos.dev@gmail.com) | Security inquiries, partnerships, and contributor support |
 
 <div align="center">
-  <sub>Released under the <a href="https://github.com/ClareOS/ClareOS/blob/main/LICENSE"><strong>MIT License</strong></a> · Built with transparency for the Cloudflare developer community.</sub>
+  <br />
+  <a href="https://clareos.github.io">
+    <img src="https://clareos.github.io/brand/clareos-logo.png" alt="ClareOS" width="36" height="36" />
+  </a>
+  <br />
+  <sub>Released under the <a href="https://github.com/ClareOS/ClareOS/blob/main/LICENSE"><strong>MIT License</strong></a> · Everything You Need for Cloudflare Development.</sub>
 </div>
